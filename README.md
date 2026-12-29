@@ -1,89 +1,133 @@
-# Moon-Colony
+# 문 콜로니 (Moon Colony) — 한국어판
 
-**[브라우저에서 바로 플레이 · Play in your browser](https://t9t9.github.io/Moon-Colony/)**　·　[20초 영상 · Watch in Full HD](media/Moon-Colony-20s.mp4)
+달의 첫 착륙 지점에서 출발해 작은 행성 전체를 도시로 키워 나가는 3D 관찰형 건설 시뮬레이션입니다. 브라우저에서 바로 실행되며 데스크톱과 모바일을 모두 지원합니다.
 
-달의 첫 발자국에서 반대편의 도시까지, 작은 행성의 하루를 지켜보세요.  
-Watch a landing site grow into a network of cities on both sides of a miniature moon.
+**[▶ 한국어판 플레이하기](https://sigco3111.github.io/Moon-Colony/)**
 
-<a href="https://t9t9.github.io/Moon-Colony/"><img src="media/gameplay.gif" width="800" height="450" alt="Moon-Colony gameplay from landing to liftoff"></a>
+> 원작: [t9t9/Moon-Colony](https://github.com/t9t9/Moon-Colony) · [원작 플레이 페이지](https://t9t9.github.io/Moon-Colony/)
+> 이 저장소는 원작자의 **비공식 한국어판**입니다. 원작은 이미 한국어/영어를 모두 지원하며, 이 판은 **한국어를 기본 언어로** 설정하고 한국어 README를 붙인 배포본입니다. 자세한 내용은 아래 [이번 한국어판에서 바꾼 것](#이번-한국어판에서-바꾼-것)을 참고하세요.
 
-## 달에서 보낸 첫날
+![타이틀 화면](media/01-title.jpg)
 
-착륙선 옆에 태양광 패널이 펼쳐지고, 두 명의 개척자가 첫 거주동에 불을 켭니다. 얼음 광산으로 향하는 운반차 한 대를 따라가 보세요. 실어 온 얼음이 물이 되고, 온실에서 자란 작물이 다음 이주민을 맞을 식량이 됩니다. 어느새 시야 밖으로 사라진 도로는 달 뒷면의 도시까지 이어집니다.
+## 어떤 게임인가
 
-기지는 스스로 성장합니다. 채굴, 건설, 정착 중 어디에 힘을 실을지 선택하고 그 변화를 지켜보세요. 우주항에서는 엔진부터 캡슐까지 보급선을 조립합니다. 가끔은 발사대보다 먼저 하늘을 살펴보세요. 잠시 기지를 구경하러 오는 손님이 있습니다.
+착륙선 옆에 태양광 패널이 펼쳐지고, 두 명의 개척자가 첫 거주동에 불을 켭니다. 얼음 광산으로 내려가는 운반차를 따라가면 실어 온 얼음이 정제수로 바뀌고, 온실에서 자란 작물이 다음 이주민을 맞이합니다. 어느새 시야 밖으로 사라진 도로는 달 뒷면의 도시까지 이어집니다.
 
-### 제작 이야기
+플레이어가 직접 유닛을 조종하는 게임이 아니라, **자라나는 기지를 관찰하고 운영 방침을 정하는 게임**입니다. 채굴·건설·정착 중 어디에 힘을 실을지 고르면 그에 맞춰 시설이 지어지고 인구가 늘고 도시가 확장됩니다. 카메라는 달 전체 궤도 뷰와 기지 밀착 뷰를 오가고, 월면차와 운반차를 따라가는 추적 시점도 있습니다.
 
-구형 지형을 따라 36개 프로젝트와 187개 시설을 배치했습니다. 달의 곡면에 맞춰 도로를 놓고 차량을 움직였으며, Blender로 만든 기지의 모서리와 유리 돔에 빛이 맺히도록 조명을 조절했습니다. 미니어처 초점을 켜고 월면차를 따라가면 엔진 소리와 작업음도 거리에 맞춰 달라집니다.
+### 핵심 특징
 
-## A day on the Moon
+- **구형 지형 위의 미니어처 기지** — 달 전체가 하나의 작은 행성 모델입니다. 지형 곡률을 따라 도로가 놓이고 차량이 곡면을 따라 움직입니다. 줌을 당기면 기지가 미니어처 디오라마처럼 보입니다.
+- **36개 프로젝트 / 187개 시설** — 착륙 기지에서 시작해 정제소, 온실, 주거 타워, 아콜로지, 모노레일, 우주항까지 단계적으로 올라갑니다.
+- **자원 순환** — 전력 · 정제수 · 광물 · 식량 · 정착민 다섯 자원이 서로 물려 돌아갑니다. 얼음 → 정제수 → 온실 작물 → 식량 → 인구 → 건설 인력 순으로 이어집니다.
+- **운영 방침 4종** — 균형 운영 / 채굴 우선 / 건설 우선 / 정착 우선. 각 방침은 생산과 건설 속도를 실제 수치로 바꿉니다(아래 표).
+- **우주항과 보급선** — 엔진부터 캡슐까지 단계별로 조립되고, 완성되면 지구 궤도로 발사됩니다.
+- **가끔 찾아오는 방문객** — 발사대보다 먼저 하늘을 살펴보세요. 잠시 기지를 구경하러 오는 UFO를 추적할 수 있습니다.
+- **자동 저장** — 진행 상황이 브라우저에 자동 저장되어 이어하기가 가능합니다.
 
-Two settlers unfold the first solar panels beside their lander. Follow a hauler down to the ice mine and back. Its load supplies water to a greenhouse, the harvest feeds the next arrivals, and the road over the horizon eventually reaches a city on the far side.
+### 운영 방침
 
-The colony grows on its own. Choose whether to favor mining, construction or new arrivals, then watch the consequences unfold. At the spaceport, a supply rocket takes shape one stage at a time. Keep an eye on the sky between launches. An occasional visitor stops to watch, too.
-
-### Making the miniature
-
-Across 36 projects, 187 facilities take shape on a spherical landscape. Roads follow the curvature of the ground, and the wheels of each rover turn with it. The Blender models catch sunlight along the edges of airlocks and glass domes. Follow a vehicle with miniature focus enabled and listen as nearby motors and drills move across the stereo field.
-
-## 조작 · Controls
-
-| 조작 · Input | 동작 · Action |
+| 방침 | 효과 |
 |---|---|
-| 드래그 · Drag | 시점 회전 · Orbit |
-| 휠 또는 두 손가락 · Wheel or pinch | 확대와 축소 · Zoom |
-| Space / F | 일시 정지 / 배속 · Pause / Change speed |
-| G / P / R | 달 지도 / 작은 행성 / 뒷면 · Lunar map / Planet / Far side |
-| V / N | 차량 추적 / 다음 구역 · Follow a vehicle / Next district |
-| U / J | UFO 방문 중 추적 / 우주항 · Follow a visiting UFO / Spaceport |
-| Home | 자동 카메라 · Auto camera |
+| 균형 운영 | 전력과 인력을 고르게 배분합니다. |
+| 채굴 우선 | 얼음 운송 속도와 광물 생산이 40% 늘고 건설은 20% 느려집니다. |
+| 건설 우선 | 건설이 45% 빨라지고 광물 생산은 15% 줄어듭니다. |
+| 정착 우선 | 식량 생산과 이주 속도가 60% 늘고 건설은 15% 느려집니다. |
 
-시작 화면과 설정에서 한국어와 영어를 선택할 수 있습니다. 진행 상황은 현재 브라우저에 저장됩니다.  
-Choose English or Korean on the title screen or in Settings. Progress is saved in your browser.
+### 개척 구역
 
-## 게임 화면 · Screenshots
+첫 착륙 → 얼음 광산 → 온실 지구 → 돔 시티 → 적도 → 남부 전선 → 행성 뒷면 → 극지 수도 순으로 확장됩니다. 돔 도시 외곽이 완공되면 적도 개척이 시작되고, 극지 수도가 완공되면 행성 전체 개척이 끝납니다.
 
-각 장면을 누르면 1920 × 1080 원본이 열립니다. Select a frame to see it at full resolution.
+## 조작
 
-<table>
-<tr>
-<td width="50%"><a href="media/01-title.jpg"><img src="media/01-title.jpg" width="960" alt="여정의 시작 · Title screen"></a><br><strong>01　여정의 시작</strong> · Title screen</td>
-<td width="50%"><a href="media/02-landing.jpg"><img src="media/02-landing.jpg" width="960" alt="첫 착륙 · Touchdown"></a><br><strong>02　첫 착륙</strong> · Touchdown</td>
-</tr>
-<tr>
-<td width="50%"><a href="media/03-habitat.jpg"><img src="media/03-habitat.jpg" width="960" alt="첫 거주동 · First habitat"></a><br><strong>03　첫 거주동</strong> · First habitat</td>
-<td width="50%"><a href="media/04-visitor.jpg"><img src="media/04-visitor.jpg" width="960" alt="낯선 방문객 · A visitor"></a><br><strong>04　낯선 방문객</strong> · A visitor</td>
-</tr>
-<tr>
-<td width="50%"><a href="media/05-ice.jpg"><img src="media/05-ice.jpg" width="960" alt="얼음 광산 · Ice mine"></a><br><strong>05　얼음 광산</strong> · Ice mine</td>
-<td width="50%"><a href="media/06-greenhouses.jpg"><img src="media/06-greenhouses.jpg" width="960" alt="온실 지구 · Greenhouse district"></a><br><strong>06　온실 지구</strong> · Greenhouse district</td>
-</tr>
-<tr>
-<td width="50%"><a href="media/07-assembly.jpg"><img src="media/07-assembly.jpg" width="960" alt="보급선 조립 · Rocket assembly"></a><br><strong>07　보급선 조립</strong> · Rocket assembly</td>
-<td width="50%"><a href="media/08-launch.jpg"><img src="media/08-launch.jpg" width="960" alt="이륙 · Liftoff"></a><br><strong>08　이륙</strong> · Liftoff</td>
-</tr>
-<tr>
-<td width="50%"><a href="media/09-city.jpg"><img src="media/09-city.jpg" width="960" alt="유리 돔 도시 · City under glass"></a><br><strong>09　유리 돔 도시</strong> · City under glass</td>
-<td width="50%"><a href="media/10-far-side.jpg"><img src="media/10-far-side.jpg" width="960" alt="달 뒷면 · Far side"></a><br><strong>10　달 뒷면</strong> · Far side</td>
-</tr>
-<tr>
-<td width="50%"><a href="media/11-capital.jpg"><img src="media/11-capital.jpg" width="960" alt="극지 수도 · Polar capital"></a><br><strong>11　극지 수도</strong> · Polar capital</td>
-<td width="50%"><a href="media/12-moon.jpg"><img src="media/12-moon.jpg" width="960" alt="달 전체 보기 · Lunar overview"></a><br><strong>12　달 전체 보기</strong> · Lunar overview</td>
-</tr>
-</table>
+| 입력 | 동작 |
+|---|---|
+| 드래그 | 시점 회전 |
+| 휠 / 두 손가락 벌리기 | 확대·축소 |
+| 우클릭 드래그 / 두 손가락 이동 | 화면 이동 |
+| Space | 재생 / 일시 정지 |
+| F | 진행 속도 변경 |
+| C | 카메라 모드 |
+| G | 달 전체 보기 / 기지로 돌아가기 |
+| P | 작은 행성 보기 |
+| R | 행성 뒷면 보기 |
+| V | 차량 추적 |
+| N | 다음 구역 |
+| U / J | 방문 UFO 추적 / 우주항 |
+| Home | 자동 카메라 |
+| B | 식민지 운영 |
+| L | 개척 기록 |
+| H | 화면 표시 숨기기 |
+| M | 소리 켜기 / 끄기 |
+| Esc | 설정 |
 
-## 실행 환경 · Playback
+모바일에서는 한 손가락 회전, 두 손가락 이동, 핀치 확대를 사용합니다.
 
-모바일에서는 2K 달 지도와 경량 모델을 사용합니다. PC는 같은 주소에서 원본 모델과 8K 지도를 추가로 불러옵니다. 기기에 따라 최대 텍스처 해상도가 달라질 수 있습니다.
+## 설정
 
-Mobile devices use the included 2K lunar maps. Desktop browsers request the original models and 8K maps separately, subject to GPU limits. For local play, keep `index.html` and `desktop-hd.js` in the same folder.
+- **언어** — 한국어 / English (타이틀 화면 우상단, 설정 안)
+- **그래픽 품질** — AUTO 포함 단계별 품질
+- **미니어처 초점 효과** — 피사계 심도로 디오라마 느낌을 강하게
+- **빛 번짐(Bloom)**, **모션 블러**
+- **음악 / 효과음** 개별 on·off
 
-## 제작 자료 · Credits
+## 스크린샷
 
-- Lunar maps · [NASA CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/) · NASA Goddard Space Flight Center, Scientific Visualization Studio, Ernie Wright. LROC team, NASA, GSFC and Arizona State University. LOLA team, NASA and GSFC.
-- Earth · [The Blue Marble](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/) · NASA Goddard Space Flight Center, Reto Stöckli, Robert Simmon and the MODIS team. NASA does not sponsor or endorse this game.
-- [Moon 03](https://polyhaven.com/a/moon_03) · Greg Zaal, Rico Cilliers, Jenelle van Heerden. [Rock Face 03](https://polyhaven.com/a/rock_face_03) · Dario Barresi, Rico Cilliers. [Quarry 01](https://polyhaven.com/a/quarry_01) · Sergej Majboroda. [Poly Haven CC0](https://polyhaven.com/license).
-- [Three.js](https://github.com/mrdoob/three.js) · MIT. [Space Grotesk](https://github.com/floriankarsten/space-grotesk) · SIL OFL 1.1. License notices are included in the game.
-- Original music *Libration* and sound effects created with OpenAI Sound.
+원작 저장소의 1920×1080 캡처입니다(원작 자료).
 
+| | |
+|---|---|
+| ![첫 착륙](media/02-landing.jpg) **첫 착륙** | ![첫 거주동](media/03-habitat.jpg) **첫 거주동** |
+| ![낯선 방문객](media/04-visitor.jpg) **낯선 방문객** | ![얼음 광산](media/05-ice.jpg) **얼음 광산** |
+| ![온실 지구](media/06-greenhouses.jpg) **온실 지구** | ![보급선 조립](media/07-assembly.jpg) **보급선 조립** |
+| ![발사](media/08-launch.jpg) **보급선 발사** | ![돔 시티](media/09-city.jpg) **돔 시티** |
+| ![행성 뒷면](media/10-far-side.jpg) **행성 뒷면** | ![극지 수도](media/11-capital.jpg) **극지 수도** |
+
+![달 전체](media/12-moon.jpg)
+
+## 기술 상세
+
+- **형태** — 빌드 산출물만 공개된 저장소입니다. 소스 트리와 빌드 설정은 없고, 완성된 산출물 두 개로 구성됩니다.
+  - `index.html` (12.4MB) — CSS, 게임 코드, base64로 인라인된 웹폰트(woff2)까지 들어 있는 단일 파일. 이 파일 하나로 게임이 실행됩니다.
+  - `desktop-hd.js` (58.2MB) — 고해상도 3D 모델(GLB)을 base64로 담은 파일. 페이지가 `window.moonColonyHD` 전역으로 읽어 갑니다.
+  - `media/` — 스크린샷 12장, 20초 소개 영상(mp4), 게임플레이 GIF.
+- **렌더링** — three.js r182 기반 WebGL. 후처리로 피사계 심도(미니어처 초점), 블룸, 모션 블러를 사용합니다. 코드에 WebGPU 어댑터를 감지하는 경로도 있습니다.
+- **지형과 모델** — 구형 지형 위에 프로젝트를 배치하고, 도로와 차량 이동을 곡면에 맞춰 계산합니다. 기지 모델은 Blender로 제작되었고, 앰비언트 사운드는 카메라 거리에 따라 좌우로 퍼집니다.
+- **다국어 구조** — 원문 문자열이 한국어이고, 영어는 사전(109개 항목)과 정규식 치환(19개 패턴)으로 덮어쓰는 방식입니다. 언어 선택은 `localStorage["Moon-Colony.language"]`에 저장되고 `?lang=ko` / `?lang=en` 쿼리로도 지정됩니다.
+- **저장** — 진행 상황은 `localStorage["Moon-Colony.v1"]`에 자동 저장됩니다.
+- **서버 없음** — 계정, 서버, 외부 API 호출이 없는 순수 정적 사이트라 GitHub Pages 같은 정적 호스팅에서 그대로 동작합니다.
+
+## 이번 한국어판에서 바꾼 것
+
+원작은 이미 한국어를 완전히 지원합니다(한국어가 원문). 이 저장소에서 손댄 부분은 세 가지입니다.
+
+1. **기본 언어를 한국어로 변경** — 첫 방문 시 영어가 뜨던 것을 한국어가 뜨도록 바꿨습니다. 코드상 언어 판정 한 줄과 `<html lang>` 값만 수정했습니다.
+2. **한국어 README** — 이 문서. 원문 README는 `README.en.md`로 보존했습니다.
+3. 나머지 게임 코드, 3D 모델, 폰트, 미디어는 원작 그대로입니다. 번역 작업은 하지 않았습니다.
+
+영어로 보고 싶으면 타이틀 화면 우상단의 ENGLISH 버튼을 누르거나 `?lang=en`으로 접속하면 됩니다.
+
+## 실행 방법
+
+- 배포본: <https://sigco3111.github.io/Moon-Colony/>
+- 로컬 실행: 저장소를 내려받은 뒤 해당 폴더에서 정적 서버를 띄우고 접속합니다.
+
+```bash
+python3 -m http.server 8000
+# http://localhost:8000/
+```
+
+`desktop-hd.js`를 함께 두어야 고해상도 모델을 불러옵니다. WebGL을 사용하므로 최신 브라우저와 GPU 가속이 필요합니다.
+
+## 검증 상태
+
+- 배포본에서 한국어가 기본으로 표시되고 언어 전환이 동작하는 것까지 확인했습니다.
+- 원작에서 확인된 범위(착륙 → 광산 → 온실 → 도시 → 뒷면 → 극지 수도)는 그대로이며, 이 판에서 게임 로직을 수정하지 않았습니다.
+- 모바일 실기기 플레이와 엔딩까지의 전체 플레이는 이 판에서 별도로 검증하지 않았습니다(원작과 동일한 코드).
+
+## 라이선스와 크레딧
+
+- **원작**: [t9t9/Moon-Colony](https://github.com/t9t9/Moon-Colony) — 디자인, 3D 모델, 사운드, 코드 모두 원작자 t9t9의 작업물입니다.
+- **라이선스**: 원작 저장소에 LICENSE 파일이 없습니다. 즉 별도 라이선스가 부여되지 않은 상태이며, 이 저장소는 원작자의 허락을 받은 배포본이 아닙니다.
+- **비공식 한국어판**입니다. 원작자 요청이 있으면 이 저장소는 비공개로 전환합니다.
+- 원작 저장소: <https://github.com/t9t9/Moon-Colony> · 원작 플레이: <https://t9t9.github.io/Moon-Colony/>
