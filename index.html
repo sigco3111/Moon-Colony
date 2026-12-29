@@ -5067,8 +5067,8 @@ coat=finish;localPoint=position;`),i.fragmentShader=e+`uniform sampler2D surface
     ev.target.value="";
   });
   function sync(){
-    var t=document.getElementById("titleScreen");
-    bar.hidden = !(t && t.hidden);
+    var t=document.getElementById("titleScreen"), hud=document.getElementById("hud");
+    bar.hidden = !(t && t.hidden && hud && !hud.hidden);
     var ko=!en();
     document.getElementById("koExport").textContent=ko?"세이브 내보내기":"Export save";
     document.getElementById("koImport").textContent=ko?"세이브 가져오기":"Import save";
